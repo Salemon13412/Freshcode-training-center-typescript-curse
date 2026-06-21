@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>TypeScript Проєкт</title>
+</head>
+<body id="body">
+    <section>
+        <article>
+            <h1>Привітання та кольори</h1>
+            <label>Ім'я: <input type="text" id="nameInput" value="Аліна"></label><br>
+            <div id="incorrectName"></div><br>
+            <label>Вік: <input type="number" id="ageInput" value="22"></label><br>
+            <div id="incorrectAge"></div><br>
+            <label>Хобі: <input type="text" id="hobbyInput" value="фотографія"></label><br>
+            <div id="incorrectHobby"></div><br>
+            <label>Досвід (років): <input type="number" id="experienceInput" value="6"></label><br>
+            <div id="incorrectExp"></div><br>
+            <label>Колір фону:
+                <select id="colorSelect">
+                <option value="red">Червоний</option>
+                <option value="green">Зелений</option>
+                <option value="blue">Синій</option>
+                </select>
+            </label><br><br>
+            <div id="incorrectAns"></div>
+            <button id="runButton">Показати привітання</button>
+            <div id="resultBlock"></div>
+        </article>
+    </section>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
